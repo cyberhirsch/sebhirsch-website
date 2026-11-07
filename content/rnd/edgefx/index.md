@@ -109,7 +109,7 @@ cheaper.
 ### Requirements
 
 - Unreal Engine 5.8, Windows, DirectX 12 / Shader Model 6.
-- The deferred renderer with the classic GBuffer — Substrate must be off.
+- The deferred renderer. With Substrate, simple and single-slab materials get the effect (multi-layer, clear coat, cloth, subsurface, hair, eye and water materials are left as they are).
 - Custom Depth-Stencil Pass set to *Enabled with Stencil* (the plugin switches it on).
 - Distance-field dirt and streaks need *Generate Mesh Distance Fields*; without it,
   dirt falls back to inner edges only.
