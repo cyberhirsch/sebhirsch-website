@@ -119,6 +119,50 @@ The complete add-on with all 1,295 lenses is free to download for a limited time
   OptiX. CUDA, HIP, Metal and oneAPI cannot run these cameras.
 - **License:** GNU GPL, version 3 or later.
 
+### How to Use
+
+**1. Open the lens browser.** Select your camera, press N in the 3D Viewport and open the **blenser** tab. The same
+panel is also in Camera Properties, under **blenser Lens**. If a red warning shows, click **Fix**: it switches the
+scene to Cycles, turns on Open Shading Language and turns off adaptive sampling, which would leave faint flare noisy.
+
+**2. Pick a lens.** Type any part of its name: focal length, maker, lens name, year or patent number ("helios",
+"58 mm", "1931", "noct"). Narrow the list by type and format, by a focal-length range, and sort it by focal length,
+f-number, year or name. The drawing below the list is the lens's real cross-section. Click **Use Lens**.
+
+![The blenser tab in the 3D Viewport sidebar: search, list, lens drawing and Use Lens](howto-1-pick.jpg)
+
+The camera becomes a Cycles custom camera running that lens. The sensor width is set to the lens's format, and the
+f-number to no wider than the lens's maximum. Switching to another lens keeps your effect settings.
+
+**3. Render.** Use Rendered viewport shading or F12, on the CPU or on an NVIDIA card with OptiX. Focus works as on any
+Blender camera: the Depth of Field focus distance or focus object. The bokeh, the colour fringes, the vignetting,
+the distortion and the focus breathing all come from the lens itself.
+
+![A Helios 44 on the camera in the Rendered viewport](howto-2-viewport.jpg)
+
+**4. Shape the look.** The **Effects** panel starts with five presets, **Clean**, **Vintage**, **Flare**, **Dirty
+Lens** and **Onion Rings**, then lists every setting:
+
+- **Aperture:** f-number, number of blades, their roundness and rotation.
+- **Focus:** a focus override in metres, and how strongly the lens breathes when it focuses.
+- **Optics:** coating, Fresnel loss, dispersion, distortion and vignetting, each on or off; **Ideal Thin Lens**
+  for a perfect lens of the same focal length to compare against.
+- **Flare:** ghost strength, starburst and veiling glare.
+- **Imperfections:** onion-ring bokeh from aspheric polishing, dust, smudge, scratches, and your own dirt map.
+
+![The Effects panel with its presets, and the Ghosts & Glow panel below it](howto-3-effects.jpg)
+
+**5. Ghosts & Glow.** Ghosts rendered inside the camera arrive as noise, one stray sample at a time. For stills, the
+**Ghosts & Glow (Post)** panel adds them clean instead: click **Render with Ghosts & Glow**. blenser renders the frame,
+finds its brightest lights, traces their ghosts through the lens and adds glow from the smudges and scratches you set.
+The result appears as the image **blenser post** in any open Image Editor. **Ghost Strength** 1 is the lens's real
+reflectance; **Light Threshold** and **Max Lights** choose which lights flare; **Quality** trades speed for
+smoother ghost edges.
+
+**Render farms.** By default the lens shader is stored inside the .blend, so the file renders on machines without
+blenser, such as SheepIt. Turn **Embed Shaders in the .blend** off in the add-on's preferences to link the shader file
+instead.
+
 Maker and product names identify the patented designs only. blenser is not affiliated with or endorsed by any lens
 maker.
 
