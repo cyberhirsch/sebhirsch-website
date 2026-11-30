@@ -121,6 +121,8 @@ The complete add-on with all 1,295 lenses is free to download for a limited time
 
 ### How to Use
 
+Every panel, button and setting is described in the [full blenser documentation](/rnd/blenser-docs/).
+
 **1. Open the lens browser.** Select your camera, press N in the 3D Viewport and open the **blenser** tab. The same
 panel is also in Camera Properties, under **blenser Lens**. If a red warning shows, click **Fix**: it switches the
 scene to Cycles, turns on Open Shading Language and turns off adaptive sampling, which would leave faint flare noisy.
