@@ -108,8 +108,8 @@ The complete add-on with all 1,295 lenses is free to download for a limited time
 [Superhive](https://superhivemarket.com/).
 
 <div class="mt-8 mb-12">
-    <a href="https://github.com/cyberhirsch/sebhirsch-website/releases/download/blenser-1.0.0/blenser-1.0.0.zip" class="inline-flex items-center px-8 py-4 text-lg font-bold text-white transition-all bg-primary-600 rounded-lg hover:bg-primary-500 hover:scale-105 shadow-xl shadow-primary-900/20">
-        Download blenser 1.0.0 (27 MB) &nbsp; &rarr;
+    <a href="https://github.com/cyberhirsch/sebhirsch-website/releases/download/blenser-1.2.0/blenser-1.2.0.zip" class="inline-flex items-center px-8 py-4 text-lg font-bold text-white transition-all bg-primary-600 rounded-lg hover:bg-primary-500 hover:scale-105 shadow-xl shadow-primary-900/20">
+        Download blenser 1.2.0 (27 MB) &nbsp; &rarr;
     </a>
 </div>
 
@@ -167,8 +167,7 @@ any lens of the library, or start a new one. Change radii, spacings and glasses 
 drawing traces the rays. The line under the drawing gives focal length, back focus, f-number, exit pupil and the
 on-axis spot size. **Save** keeps your version in your own lens folder; the shipped library is never changed.
 **Build shader** turns it into a lens shader, and it appears in the lens list under **Your Lenses**, ready for
-**Use Lens**. An edited library lens replaces the original in your list. The Lens Editor ships with the next update of
-the add-on.
+**Use Lens**. An edited library lens replaces the original in your list.
 
 ![The lens editor in the browser: a Helios 44 with its ray trace, lens data and surface table](howto-4-editor.jpg)
 
