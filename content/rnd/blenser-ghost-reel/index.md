@@ -159,6 +159,19 @@ The result appears as the image **blenser post** in any open Image Editor. **Gho
 reflectance; **Light Threshold** and **Max Lights** choose which lights flare; **Quality** trades speed for
 smoother ghost edges.
 
+**6. Make your own lens.** The **Lens Editor** button above the lens list opens blenser's lens editor in your
+browser. Blender serves it on your own machine, so it needs no internet connection and no separate install. Open
+any lens of the library, or start a new one. Change radii, spacings and glasses in the surface table while the
+drawing traces the rays. The line under the drawing gives focal length, back focus, f-number, exit pupil and the
+on-axis spot size. **Save** keeps your version in your own lens folder; the shipped library is never changed.
+**Build shader** turns it into a lens shader, and it appears in the lens list under **Your Lenses**, ready for
+**Use Lens**. An edited library lens replaces the original in your list. The Lens Editor ships with the next update of
+the add-on.
+
+![The lens editor in the browser: a Helios 44 with its ray trace, lens data and surface table](howto-4-editor.jpg)
+
+![A Cooke triplet from the 1895 patent, open in the lens editor](howto-5-editor-triplet.jpg)
+
 **Render farms.** By default the lens shader is stored inside the .blend, so the file renders on machines without
 blenser, such as SheepIt. Turn **Embed Shaders in the .blend** off in the add-on's preferences to link the shader file
 instead.
