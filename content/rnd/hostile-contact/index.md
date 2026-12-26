@@ -4,7 +4,7 @@ date: 2026-12-26T09:00:00+01:00
 draft: false
 categories: ["Research & Development"]
 tags: ["Game Development", "Unreal Engine", "Blender", "Generative AI", "Spaceships", "Making Of"]
-featured_image: "featured.jpg"
+featured_image: "featured-v1.jpg"
 description: "The making of my space combat game for Unreal Engine 5.8: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
 progress:
   - {name: "Textures", value: 83, note: "Of the models so far: 15 of 21 ships, no rooms yet"}
@@ -35,7 +35,7 @@ There is nothing to play yet. This page shows how the game is made, the good day
   own worker, and a supervisor compares every round with the concept picture.
 - **Decisions** are mine: which design, which colours, what goes back.
 
-{{< compare before="freighter-art.jpg" after="freighter-painted.jpg" alt="Supply freighter: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="freighter-art-v1.jpg" after="freighter-painted-v1.jpg" alt="Supply freighter: AI concept art and the painted game model" labels="Concept art|Game model" >}}
 
 ### Progress
 
@@ -61,28 +61,28 @@ The human fleet gets its paint. The rule is 60 / 30 / 10: one main colour, one f
 with light grey, steel blue and amber. Then I looked at the freighter concept again and changed to dark
 grey, navy blue and yellow.
 
-{{< compare before="swift-light.jpg" after="swift-dark.jpg" alt="SF-7 Swift, the interceptor" labels="First scheme|New scheme" >}}
+{{< compare before="swift-light-v1.jpg" after="swift-dark-v1.jpg" alt="SF-7 Swift, the interceptor" labels="First scheme|New scheme" >}}
 
 The change was cheap because the colour is not in the texture. The hull is painted in one neutral grey with all its
 dirt and wear, and a mask says which colour goes where. New colours need no new bake. Only military ships wear
 this scheme; civilian ships keep the colours of their concept art. Fifteen ships are painted so far.
 
-![B-4 Halberd, the bomber](halberd.jpg)
+![B-4 Halberd, the bomber](halberd-v1.jpg)
 
-![HF-12 Mastiff, the heavy fighter](mastiff.jpg)
+![HF-12 Mastiff, the heavy fighter](mastiff-v1.jpg)
 
-![The destroyer Intrepid, 320 m long](intrepid.jpg)
+![The destroyer Intrepid, 320 m long](intrepid-v1.jpg)
 
-![The carrier Lexington, 887 m long](lexington.jpg)
+![The carrier Lexington, 887 m long](lexington-v1.jpg)
 
-![A mining ship and a farm ship in their own colours](civilian-ships.jpg)
+![A mining ship and a farm ship in their own colours](civilian-ships-v1.jpg)
 
 Weapons and landing gears got the same paint. The fourteen weapon models also move now: they turn, raise their
 barrels, recoil, open hatches and reload.
 
-![Main gun, gatling turret and missile launcher](weapons.jpg)
+![Main gun, gatling turret and missile launcher](weapons-v1.jpg)
 
-![Two of the eight landing gears, with doors and plated bodies](landing-gear.jpg)
+![Two of the eight landing gears, with doors and plated bodies](landing-gear-v1.jpg)
 
 #### 23 to 25 December 2026: A Fleet, Then Its Parts
 
@@ -90,11 +90,11 @@ Twenty ships were modelled in one night, one AI worker per ship. On the 25th the
 got their UVs and separate turrets and engines. Eight landing gears, fourteen weapons and four cockpits
 followed.
 
-{{< compare before="prospector-art.jpg" after="prospector-model.jpg" alt="Prospector, a mining craft: AI concept art and the model, still without textures" labels="Concept art|Model" >}}
+{{< compare before="prospector-art-v1.jpg" after="prospector-model-v1.jpg" alt="Prospector, a mining craft: AI concept art and the model, still without textures" labels="Concept art|Model" >}}
 
 The aliens are bronze. This is the first material test on one of their ships, not the final texture.
 
-{{< compare before="hive-art.jpg" after="hive-model.jpg" alt="Venthari Hive: AI concept art and the material test on the model" labels="Concept art|Material test" >}}
+{{< compare before="hive-art-v1.jpg" after="hive-model-v1.jpg" alt="Venthari Hive: AI concept art and the material test on the model" labels="Concept art|Material test" >}}
 
 What went wrong:
 
