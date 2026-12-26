@@ -1,0 +1,20 @@
+{{- /* Progress bars from the page's `progress` front matter (list of name, value in %, note). Usage: {{< progress-bars >}} */ -}}
+<div class="pb">
+  {{- range .Page.Params.progress }}
+  <div class="pb-row">
+    <span class="pb-name">{{ .name }}</span>
+    <span class="pb-track" aria-hidden="true"><span class="pb-fill" style="width: {{ .value }}%"></span></span>
+    <span class="pb-value">{{ .value }} %</span>
+    <span class="pb-note">{{ .note }}</span>
+  </div>
+  {{- end }}
+</div>
+<style>
+  .pb { margin: 1.5rem 0 2rem; display: grid; gap: .6rem; }
+  .pb-row { display: grid; grid-template-columns: 9.5rem minmax(6rem, 1fr) 3.5rem minmax(0, 1.4fr); gap: 1rem; align-items: center; font-size: .95rem; line-height: 1.35; }
+  .pb-track { height: 6px; border-radius: 3px; background: rgba(127,127,127,.28); overflow: hidden; }
+  .pb-fill { display: block; height: 100%; border-radius: 3px; background: #F0B32A; }
+  .pb-value { text-align: right; font-variant-numeric: tabular-nums; }
+  .pb-note { opacity: .7; font-size: .875rem; }
+  @media (max-width: 700px) { .pb-row { grid-template-columns: 1fr 3.5rem; gap: .25rem 1rem; } .pb-track, .pb-note { grid-column: 1 / -1; } .pb-value { grid-row: 1; grid-column: 2; } }
+</style>
