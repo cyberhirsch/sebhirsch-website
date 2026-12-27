@@ -7,13 +7,13 @@ tags: ["Game Development", "Unreal Engine", "Blender", "Generative AI", "Spacesh
 featured_image: "featured-v1.jpg"
 description: "The making of my space combat game for Unreal Engine 5.8: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
 progress:
-  - {name: "Textures", value: 83, note: "Of the models so far: 15 of 21 ships, no rooms yet"}
+  - {name: "Textures", value: 85, note: "Of the models so far: 19 of 25 ships"}
   - {name: "Landing gear", value: 80, note: "8 modelled, rigged and painted"}
   - {name: "Tools", value: 77, note: "Generators, review page, texture pipeline"}
+  - {name: "Ships", value: 45, note: "25 of 42 ships and structures modelled"}
   - {name: "Weapons", value: 42, note: "20 of 32 modelled, 14 models painted and moving"}
-  - {name: "Ships", value: 37, note: "21 of 42 ships and structures modelled"}
+  - {name: "Interiors", value: 27, note: "Wall and furniture kit, stairs, parts of the hangar; no finished room yet"}
   - {name: "Characters", value: 20, note: "Written, not designed yet"}
-  - {name: "Interiors", value: 14, note: "Cockpits and a hangar; 24 of 254 pieces for the rooms"}
   - {name: "Missions", value: 11, note: "All outlined, two in detail, none playable"}
   - {name: "Unreal gameplay", value: 11, note: "The flight code builds, missions and HUD are missing"}
   - {name: "Sound", value: 8, note: "Flight effects only"}
@@ -39,7 +39,7 @@ There is nothing to play yet. This page shows how the game is made, the good day
 
 ### Progress
 
-Status of 26 December 2026. **Overall about 27 %**, weighted by how much each area matters for the finished game.
+Status of 27 December 2026. **Overall about 30 %**, weighted by how much each area matters for the finished game.
 Finished models are not a finished game: none of the new ones has been tested in Unreal.
 
 {{< progress-bars >}}
@@ -54,6 +54,40 @@ Finished models are not a finished game: none of the new ones has been tested in
 6. **The rest of the campaign.**
 
 ### Journal
+
+#### 27 December 2026: Four Ships and a Corridor
+
+Four new ships, each from concept art to a painted game model in one day. The first is the Owl, a scout with
+three gun turrets. She flies for the navy, so she wears grey, navy blue and yellow instead of the light blue of her
+concept.
+
+{{< compare before="owl-art-v1.jpg" after="owl-v1.jpg" alt="R-2 Owl, the armed scout: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+
+The Finch is a trainer for two, cadet in front, instructor behind. She keeps the white of her concept.
+
+{{< compare before="finch-art-v1.jpg" after="finch-v1.jpg" alt="T-3 Finch, the trainer: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+
+The Patience is an old freighter, 520 m long. Her rust is different on each side.
+
+{{< compare before="patience-art-v1.jpg" after="patience-v1.jpg" alt="Patience, an old freighter: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+
+The Wayfarer is a former passenger liner, 640 m long, with more than 1,300 small windows.
+
+![The Wayfarer, a former passenger liner](wayfarer-v1.jpg)
+
+The carrier also gets an inside. A kit of 42 pieces on a 3 m grid is ready, with textures: walls, doors, floor,
+ceiling, bunks, tables, chairs. Stairs, a lift and the first parts of the hangar fit to it. No room is put together yet;
+this is a test corridor.
+
+![Test corridor built from the interior kit](corridor-v1.jpg)
+
+What went wrong:
+
+- The first concept pictures of the hangar looked like a warehouse of today. Now there is a rule: everything
+  inside must look as if the same shipyard had built it. Seventeen pictures were made again.
+- The hangar floor showed a pattern, because every plate looked the same. Turning the plates by quarter turns
+  and mixing the texture with itself hides it.
+- The missile loader grips from above, and there is too little room under our heavy fighter. That is still open.
 
 #### 26 December 2026: Colour
 
