@@ -7,10 +7,10 @@ tags: ["Game Development", "Unreal Engine", "Blender", "Generative AI", "Spacesh
 featured_image: "featured-v1.jpg"
 description: "The making of my space combat game for Unreal Engine 5.8: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
 progress:
-  - {name: "Textures", value: 85, note: "Of the models so far: 19 of 25 ships"}
+  - {name: "Textures", value: 86, note: "Of the models so far: 21 of 27 ships and structures"}
   - {name: "Landing gear", value: 80, note: "8 modelled, rigged and painted"}
   - {name: "Tools", value: 77, note: "Generators, review page, texture pipeline"}
-  - {name: "Ships", value: 45, note: "25 of 42 ships and structures modelled"}
+  - {name: "Ships", value: 48, note: "27 of 43 ships and structures modelled"}
   - {name: "Weapons", value: 42, note: "20 of 32 modelled, 14 models painted and moving"}
   - {name: "Interiors", value: 27, note: "Wall and furniture kit, stairs, parts of the hangar; no finished room yet"}
   - {name: "Characters", value: 20, note: "Written, not designed yet"}
@@ -39,7 +39,7 @@ There is nothing to play yet. This page shows how the game is made, the good day
 
 ### Progress
 
-Status of 27 December 2026. **Overall about 30 %**, weighted by how much each area matters for the finished game.
+Status of 27 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
 Finished models are not a finished game: none of the new ones has been tested in Unreal.
 
 {{< progress-bars >}}
@@ -48,20 +48,53 @@ Finished models are not a finished game: none of the new ones has been tested in
 
 1. **Story and design:** mostly done.
 2. **Models:** in work. The alien fighters are the biggest gap.
-3. **Textures:** in work. Of the modelled human ships one carrier is left, then the aliens.
+3. **Textures:** in work. Of the modelled human ships one carrier is left. The first alien is painted, five more wait.
 4. **First ship in Unreal:** next.
 5. **The first two missions,** with the rooms they need, playable from start to landing.
 6. **The rest of the campaign.**
 
 ### Journal
 
+#### 27 December 2026, Evening: Two Shipyards
+
+The human fleet has a shipyard now: two orbital docks. The big one is 2,390 m long and takes a whole carrier.
+
+{{< compare before="shipyard-art-v1.jpg" after="shipyard-v1.jpg" alt="Orbital shipyard, the large dock: AI concept art and the game model" labels="Concept art|Game model" >}}
+
+The small one is 842 m long, for destroyers and freighters. Both are built like a construction kit: 85 different parts,
+placed about 11,300 times. That keeps the files small, and one better part improves the whole dock.
+
+![The small dock, 842 m long](shipyard-small-v1.jpg)
+
+The Gnat is a Venthari drone, 7 m long, and the first alien with finished textures.
+
+{{< compare before="gnat-art-v1.jpg" after="gnat-v1.jpg" alt="Gnat, a Venthari drone: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+
+The Owl changed jobs. With three turrets she is no scout, so I made her a gunship, and the fleet needed
+a new scout: the R-5 Nightjar. Twelve AI pictures in three directions came first, then I chose this sheet, also made with AI.
+There is no model yet.
+
+![R-5 Nightjar, the new scout: AI concept art, no model yet](nightjar-art-v1.jpg)
+
+The review page got better too. I can fly around a model with the keyboard, paint on the picture and send it as
+feedback to the AI worker. Canopy glass is clear now.
+
+Still in work: a jump gate, the cockpits and new canopies.
+
+What went wrong:
+
+- We parked eight ships in the docks as a test. All fit, but one touches two hanging crane arms on her way out. They
+  have to fold up first.
+- The concept sheet of the big dock contradicts itself: the crane stands on one side in one view and on the other side
+  in the next. We had to pick one.
+
 #### 27 December 2026: Four Ships and a Corridor
 
-Four new ships, each from concept art to a painted game model in one day. The first is the Owl, a scout with
-three gun turrets. She flies for the navy, so she wears grey, navy blue and yellow instead of the light blue of her
+Four new ships, each from concept art to a painted game model in one day. The first is the Owl, a gunship with
+three turrets. She flies for the navy, so she wears grey, navy blue and yellow instead of the light blue of her
 concept.
 
-{{< compare before="owl-art-v1.jpg" after="owl-v1.jpg" alt="R-2 Owl, the armed scout: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="owl-art-v1.jpg" after="owl-v1.jpg" alt="G-2 Owl, the gunship: AI concept art and the painted game model" labels="Concept art|Game model" >}}
 
 The Finch is a trainer for two, cadet in front, instructor behind. She keeps the white of her concept.
 
