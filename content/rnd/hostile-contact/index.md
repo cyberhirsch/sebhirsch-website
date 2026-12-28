@@ -7,10 +7,10 @@ tags: ["Game Development", "Unreal Engine", "Blender", "Generative AI", "Spacesh
 featured_image: "featured-v1.jpg"
 description: "The making of my space combat game for Unreal Engine 5.8: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
 progress:
-  - {name: "Textures", value: 86, note: "Of the models so far: 21 of 27 ships and structures"}
+  - {name: "Textures", value: 88, note: "Of the models so far: 23 of 29 ships and structures"}
   - {name: "Landing gear", value: 80, note: "8 modelled, rigged and painted"}
-  - {name: "Tools", value: 77, note: "Generators, review page, texture pipeline"}
-  - {name: "Ships", value: 48, note: "27 of 43 ships and structures modelled"}
+  - {name: "Tools", value: 75, note: "Generators, review page, texture pipeline"}
+  - {name: "Ships", value: 51, note: "29 of 43 ships and structures modelled"}
   - {name: "Weapons", value: 42, note: "20 of 32 modelled, 14 models painted and moving"}
   - {name: "Interiors", value: 27, note: "Wall and furniture kit, stairs, parts of the hangar; no finished room yet"}
   - {name: "Characters", value: 20, note: "Written, not designed yet"}
@@ -39,7 +39,7 @@ There is nothing to play yet. This page shows how the game is made, the good day
 
 ### Progress
 
-Status of 27 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
+Status of 28 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
 Finished models are not a finished game: none of the new ones has been tested in Unreal.
 
 {{< progress-bars >}}
@@ -54,6 +54,43 @@ Finished models are not a finished game: none of the new ones has been tested in
 6. **The rest of the campaign.**
 
 ### Journal
+
+#### 28 December 2026: A Scout, a Jump Gate and Fifteen Animals
+
+The Nightjar is a model now. The big ring at her bow is a listening sensor and can turn: it is a part of its
+own, tested every five degrees so that it touches nothing.
+
+![R-5 Nightjar, the new scout, 15 m long](nightjar-v1.jpg)
+
+The first version was too far from the concept, so I sent it back. This is the second one next to the sheet.
+
+{{< compare before="nightjar-side-art-v1.jpg" after="nightjar-side-v1.jpg" alt="R-5 Nightjar from the side: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+
+The jump gate is finished too. The sheet says 1,000 m across, but I decided on 1,600 m. The opening is almost a
+kilometre wide.
+
+{{< compare before="jump-gate-art-v1.jpg" after="jump-gate-v1.jpg" alt="Jump gate: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+
+A new tool builds alien animals. They have hard plates over soft skin, like insects and crabs, and each one is made for
+the place it lives in: long thin legs in a wetland, thick plates on a lava field. Some float on large sails. Fifteen are
+exported so far, with a skeleton and two movements each. They are not in the game yet.
+
+![Six of the fifteen animals, made by the generator](creatures-v1.jpg)
+
+The Wayfarer got new windows: 1,650 of them, in rows cut into the hull. Behind the glass are small painted rooms, and a
+shader gives them depth. So far it runs in a browser test, not in Unreal.
+
+![New windows on the Wayfarer, with rooms behind the glass](wayfarer-windows-v1.jpg)
+
+Inside the carrier, the heavy doors now slide into the wall instead of swinging open.
+
+What went wrong:
+
+- The four views on the Nightjar sheet do not fit together. From the front you can see through the ring, from the side
+  there is a joint in the way. The model has the joint.
+- Four units on the jump gate look like guns, but the gate is unarmed. That is still open.
+- Some of the random animals could have crossed their own legs. Now every new animal takes a few steps unseen before it
+  is shown, and its build is corrected.
 
 #### 27 December 2026, Evening: Two Shipyards
 
