@@ -9,7 +9,7 @@ description: "The making of my space combat game for Unreal Engine 5.8: a human 
 progress:
   - {name: "Textures", value: 88, note: "Of the models so far: 23 of 29 ships and structures"}
   - {name: "Landing gear", value: 80, note: "8 modelled, rigged and painted"}
-  - {name: "Tools", value: 75, note: "Generators, review page, texture pipeline"}
+  - {name: "Tools", value: 73, note: "Generators, review page, texture pipeline"}
   - {name: "Ships", value: 51, note: "29 of 43 ships and structures modelled"}
   - {name: "Weapons", value: 42, note: "20 of 32 modelled, 14 models painted and moving"}
   - {name: "Interiors", value: 27, note: "Wall and furniture kit, stairs, parts of the hangar; no finished room yet"}
@@ -39,7 +39,7 @@ There is nothing to play yet. This page shows how the game is made, the good day
 
 ### Progress
 
-Status of 28 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
+Status of 30 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
 Finished models are not a finished game: none of the new ones has been tested in Unreal.
 
 {{< progress-bars >}}
@@ -54,6 +54,30 @@ Finished models are not a finished game: none of the new ones has been tested in
 6. **The rest of the campaign.**
 
 ### Journal
+
+#### 29 December 2026: Metal That Looks Like Metal
+
+No new ship this time, but the old ones look better. I looked at an engine in our 3D viewer and missed the metal. The
+textures were fine. The viewer ignored the part that says what is metal, and drew everything as plastic. This is the
+Mastiff before and after the fix, with the same model and the same light. Look at the ring around the engine intake.
+
+{{< compare before="mastiff-metal-before-v1.jpg" after="mastiff-metal-after-v1.jpg" alt="HF-12 Mastiff in the 3D viewer, before and after the metal fix" labels="Before|After" >}}
+
+The barrels of the main gun look like steel now, not like grey plastic.
+
+{{< compare before="main-gun-metal-before-v1.jpg" after="main-gun-metal-after-v1.jpg" alt="Triple main gun in the 3D viewer, before and after the metal fix" labels="Before|After" >}}
+
+About 400 preview pictures had to be made again. Some pictures further down on this page are older than the
+fix.
+
+There is also a new tool, a star map. It shows the real stars around the Sun: about 8,100 stars and brown dwarfs and
+515 known planets, in a cube 150 light years wide. The game could use real stars as places.
+
+What went wrong:
+
+- Real metal mirrors its surroundings. In our dark test studio, the inside of a nozzle is now darker than before.
+- Raw star data cannot be trusted. The big catalogue has more than two million entries that only seem to be near, so
+  the map starts from a list that astronomers have checked.
 
 #### 28 December 2026: A Scout, a Jump Gate and Fifteen Animals
 
