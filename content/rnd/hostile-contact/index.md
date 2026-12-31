@@ -39,7 +39,7 @@ There is nothing to play yet. This page shows how the game is made, the good day
 
 ### Progress
 
-Status of 30 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
+Status of 31 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
 Finished models are not a finished game: none of the new ones has been tested in Unreal.
 
 {{< progress-bars >}}
@@ -54,6 +54,30 @@ Finished models are not a finished game: none of the new ones has been tested in
 6. **The rest of the campaign.**
 
 ### Journal
+
+#### 31 December 2026: The First Planets
+
+The game gets its first worlds. They come from a planet generator, another project of mine. It computes a whole
+planet from a seed and a list of settings: mountains, seas, air, clouds and plants. Claude wrote the settings, two
+versions for each of three planets. I have not chosen yet, and none of them has been in Unreal.
+
+This is the desert planet. Version A is bright, with layered canyon walls. Version B is darker, with high cliffs.
+
+{{< compare before="planet-desert-a-v1.jpg" after="planet-desert-b-v1.jpg" alt="The desert planet on the ground, two versions from the planet generator" labels="Version A|Version B" >}}
+
+The blue planet has to look good from orbit. Version A mixes land and sea, version B has one large continent.
+
+{{< compare before="planet-blue-a-v1.jpg" after="planet-blue-b-v1.jpg" alt="The blue planet from orbit, two versions from the planet generator" labels="Version A|Version B" >}}
+
+The third one has dry hills and silver-green trees, under a violet sky.
+
+![The hill planet, version B, seen from 25 m above the ground](planet-hills-v1.jpg)
+
+What went wrong:
+
+- In the first pictures the colours were too strong, and the blue planet had too much cloud. They were made again.
+- The trees are still simple. These are previews from the generator, not pictures from the game.
+- The generator cannot make gas giants or cities. They have to come from somewhere else.
 
 #### 29 December 2026: Metal That Looks Like Metal
 
