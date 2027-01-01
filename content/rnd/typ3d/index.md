@@ -60,7 +60,7 @@ start and its own flicker. Longer or shorter, the keys are retimed to fit.
 
 ![Armour plate, drawn for the game Hostile Contact](plate.jpg)
 
-The armour font started as the title of [Hostile Contact](/rnd/hostile-contact/), a space combat game. It now has
+The armour font started as the title of [Hostile Contact](/projects/hostile-contact/), a space combat game. It now has
 upper and lower case, digits and the usual symbols.
 
 ### Typing in Blender

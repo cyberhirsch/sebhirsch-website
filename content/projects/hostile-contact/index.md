@@ -2,7 +2,8 @@
 title: "Hostile Contact: Making a Space Combat Game"
 date: 2026-12-26T09:00:00+01:00
 draft: false
-categories: ["Research & Development"]
+categories: ["Game Development"]
+aliases: ["/rnd/hostile-contact/"]
 tags: ["Game Development", "Unreal Engine", "Blender", "Spaceships", "Making Of"]
 featured_image: "featured-v1.jpg"
 description: "The making of a space combat game for Unreal Engine 5.9: a human carrier fleet against the alien Venthari, documented day by day."
