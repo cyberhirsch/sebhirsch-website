@@ -5,28 +5,28 @@ draft: false
 categories: ["Research & Development"]
 tags: ["Game Development", "Unreal Engine", "Blender", "Generative AI", "Spaceships", "Making Of"]
 featured_image: "featured-v1.jpg"
-description: "The making of my space combat game for Unreal Engine 5.8: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
+description: "The making of my space combat game for Unreal Engine 5.9: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
 progress:
   - {name: "Textures", value: 88, note: "Of the models so far: 23 of 29 ships and structures"}
   - {name: "Landing gear", value: 80, note: "8 modelled, rigged and painted"}
-  - {name: "Tools", value: 73, note: "Generators, review page, texture pipeline"}
-  - {name: "Ships", value: 51, note: "29 of 43 ships and structures modelled"}
+  - {name: "Tools", value: 77, note: "Generators, review page, texture pipeline"}
+  - {name: "Ships", value: 54, note: "29 of 43 ships and structures modelled, 6 in Unreal"}
   - {name: "Weapons", value: 42, note: "20 of 32 modelled, 14 models painted and moving"}
-  - {name: "Interiors", value: 27, note: "Wall and furniture kit, stairs, parts of the hangar; no finished room yet"}
-  - {name: "Characters", value: 20, note: "Written, not designed yet"}
-  - {name: "Missions", value: 11, note: "All outlined, two in detail, none playable"}
-  - {name: "Unreal gameplay", value: 11, note: "The flight code builds, missions and HUD are missing"}
-  - {name: "Sound", value: 8, note: "Flight effects only"}
-  - {name: "Dialogue", value: 2, note: "Two missions written, nothing recorded"}
+  - {name: "Interiors", value: 32, note: "The rooms of the first mission are built, with some stand-ins"}
+  - {name: "Characters", value: 29, note: "Written, faces chosen as concept art; mannequins in the game"}
+  - {name: "Missions", value: 12, note: "All outlined, two in detail, the first one playable"}
+  - {name: "Unreal gameplay", value: 44, note: "Flight, mission events, ship scenes and dialogue run; counted for the first two missions"}
+  - {name: "Sound", value: 42, note: "Flight effects, radio, provisional voices; no music yet"}
+  - {name: "Dialogue", value: 3, note: "Two missions written, one with provisional AI voices"}
 ---
 
 ### The Project
 
-**Hostile Contact** is my space combat game for Unreal Engine 5.8. You are a pilot on a human carrier in a war
+**Hostile Contact** is my space combat game for Unreal Engine 5.9. You are a pilot on a human carrier in a war
 against the Venthari, an alien fleet of bronze and bone. You fly the missions, and between them you walk
 through the ship and talk to the crew.
 
-There is nothing to play yet. This page shows how the game is made, the good days and the mistakes.
+The first mission runs as an early test version. This page shows how the game is made, the good days and the mistakes.
 
 ### How It Is Made
 
@@ -39,8 +39,9 @@ There is nothing to play yet. This page shows how the game is made, the good day
 
 ### Progress
 
-Status of 31 December 2026. **Overall about 31 %**, weighted by how much each area matters for the finished game.
-Finished models are not a finished game: none of the new ones has been tested in Unreal.
+Status of 1 January 2027. **Overall about 41 %**, weighted by how much each area matters for the finished game.
+The jump comes from the first playable mission: many parts count only once they run in Unreal. Most of the game is
+still ahead.
 
 {{< progress-bars >}}
 
@@ -49,11 +50,50 @@ Finished models are not a finished game: none of the new ones has been tested in
 1. **Story and design:** mostly done.
 2. **Models:** in work. The alien fighters are the biggest gap.
 3. **Textures:** in work. Of the modelled human ships one carrier is left. The first alien is painted, five more wait.
-4. **First ship in Unreal:** next.
-5. **The first two missions,** with the rooms they need, playable from start to landing.
+4. **First ships in Unreal:** in work. Six are in.
+5. **The first two missions,** with the rooms they need: the first one is playable, with mannequins and other stand-ins.
 6. **The rest of the campaign.**
 
 ### Journal
+
+#### 1 January 2027: The First Mission
+
+The first mission can be played from start to end. You arrive on the carrier, walk through the ship, get your briefing,
+fly the mission, land and walk back to your bunk. Much of it was put together last night by several AI workers, while I
+slept. On New Year's Day I played it through for the first time. It took about 45 minutes and did not crash.
+
+![The title menu, picture from the game](game-title-v1.jpg)
+
+The wall and furniture kit has become real rooms: a shuttle bay, corridors, a bunk room, a ready room and a sick bay.
+
+![The main street on deck 5, picture from the game](game-street-v1.jpg)
+
+![A bunk room for four, picture from the game](game-bunk-room-v1.jpg)
+
+Six of the ship models are in Unreal now. The Swift, the interceptor you fly, waits in the hangar. The crew
+are still white mannequins.
+
+![The Swift in the hangar, picture from the game](game-hangar-v1.jpg)
+
+From here you launch. The cockpit works: speed, radar, shields and missiles are live displays.
+
+![On the catapult, seen from the cockpit, picture from the game](game-launch-v1.jpg)
+
+![On patrol, past a planet, picture from the game](game-planet-v1.jpg)
+
+The crew can talk, too. The voices are made by an AI and are provisional.
+
+Before my turn, a test pilot, a small program, played the whole mission. It took 37 minutes and never got stuck.
+There are also first packaged versions for Windows and Mac, which run without the Unreal editor. Nobody has played one
+of them to the end yet.
+
+What went wrong:
+
+- One wall of the bunk room was missing. Behind it were the stars.
+- My landing took three minutes. I flew past the carrier and lost sight of her bow.
+- In the whole fight I never lost any hull. The enemies now get better aim and decide faster. That is built, but not
+  played yet.
+- The graphics driver gave up twice during the night, with several jobs on one card. Now the jobs take turns.
 
 #### 31 December 2026: The First Planets
 
