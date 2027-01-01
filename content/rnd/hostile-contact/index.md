@@ -3,9 +3,9 @@ title: "Hostile Contact: Making a Space Combat Game"
 date: 2026-12-26T09:00:00+01:00
 draft: false
 categories: ["Research & Development"]
-tags: ["Game Development", "Unreal Engine", "Blender", "Generative AI", "Spaceships", "Making Of"]
+tags: ["Game Development", "Unreal Engine", "Blender", "Spaceships", "Making Of"]
 featured_image: "featured-v1.jpg"
-description: "The making of my space combat game for Unreal Engine 5.9: a human carrier fleet against the alien Venthari, built with AI workers and documented day by day."
+description: "The making of a space combat game for Unreal Engine 5.9: a human carrier fleet against the alien Venthari, documented day by day."
 progress:
   - {name: "Textures", value: 88, note: "Of the models so far: 23 of 29 ships and structures"}
   - {name: "Landing gear", value: 80, note: "8 modelled, rigged and painted"}
@@ -17,25 +17,41 @@ progress:
   - {name: "Missions", value: 12, note: "All outlined, two in detail, the first one playable"}
   - {name: "Unreal gameplay", value: 44, note: "Flight, mission events, ship scenes and dialogue run; counted for the first two missions"}
   - {name: "Sound", value: 42, note: "Flight effects, radio, provisional voices; no music yet"}
-  - {name: "Dialogue", value: 3, note: "Two missions written, one with provisional AI voices"}
+  - {name: "Dialogue", value: 3, note: "Two missions written, one with provisional voices"}
 ---
 
 ### The Project
 
-**Hostile Contact** is my space combat game for Unreal Engine 5.9. You are a pilot on a human carrier in a war
+**Hostile Contact** is a space combat game for Unreal Engine 5.9. You are a pilot on a human carrier in a war
 against the Venthari, an alien fleet of bronze and bone. You fly the missions, and between them you walk
 through the ship and talk to the crew.
 
 The first mission runs as an early test version. This page shows how the game is made, the good days and the mistakes.
 
+### The Story
+
+A survey ship flies into the dark beyond the frontier, with 41 people on board. Her captain sends one last message:
+
+> "Hostile contact. Repeat, hostile contact. They're not answering. They're—"
+
+Then eleven seconds of something that sounds like whispering. The message gives the war its name.
+
+Now the humans are losing it. Nobody knows how many Venthari there are, or what they want. Nobody can even say for certain
+who fired first. Your carrier is badly damaged, and the only docks that can repair her are far away, at home. It is your
+first day on board, and the morning patrol is supposed to be quiet.
+
 ### How It Is Made
 
-- **Concept art** comes from image AIs, among them Midjourney, Gemini and Dreamina. I pick what fits.
-- **Models and textures** are built by Claude, an AI, which writes and runs scripts in Blender. Each ship has its
-  own worker, and a supervisor compares every round with the concept picture.
-- **Decisions** are mine: which design, which colours, what goes back.
+- **Concept art** comes first. It sets the shape and the colours of each ship.
+- **Models and textures** are built in Blender, largely with scripts. Every round is compared with the concept picture,
+  and what does not fit goes back.
+- **The game** comes together in Unreal Engine 5.9: flight, missions, rooms and dialogue. The flight code is C++. Lumen
+  lights the rooms of the carrier, and Nanite handles their detailed walls and furniture.
+- **Own tools** fill the gaps: a 3D viewer in the browser to review every model, a generator for planets, one for alien
+  animals, and a map of the real stars around the Sun. The letters of the title come from [TYP3D](/rnd/typ3d/), a format
+  for 3D fonts.
 
-{{< compare before="freighter-art-v1.jpg" after="freighter-painted-v1.jpg" alt="Supply freighter: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="freighter-art-v1.jpg" after="freighter-painted-v1.jpg" alt="Supply freighter: concept art and the painted game model" labels="Concept art|Game model" >}}
 
 ### Progress
 
@@ -59,8 +75,8 @@ still ahead.
 #### 1 January 2027: The First Mission
 
 The first mission can be played from start to end. You arrive on the carrier, walk through the ship, get your briefing,
-fly the mission, land and walk back to your bunk. Much of it was put together last night by several AI workers, while I
-slept. On New Year's Day I played it through for the first time. It took about 45 minutes and did not crash.
+fly the mission, land and walk back to your bunk. Much of it was put together last night. The first full
+playthrough by a person, on New Year's Day, took about 45 minutes and did not crash.
 
 ![The title menu, picture from the game](game-title-v1.jpg)
 
@@ -81,25 +97,25 @@ From here you launch. The cockpit works: speed, radar, shields and missiles are 
 
 ![On patrol, past a planet, picture from the game](game-planet-v1.jpg)
 
-The crew can talk, too. The voices are made by an AI and are provisional.
+The crew can talk, too. The voices are provisional.
 
-Before my turn, a test pilot, a small program, played the whole mission. It took 37 minutes and never got stuck.
+Before that, a small test program played the whole mission. It took 37 minutes and never got stuck.
 There are also first packaged versions for Windows and Mac, which run without the Unreal editor. Nobody has played one
 of them to the end yet.
 
 What went wrong:
 
 - One wall of the bunk room was missing. Behind it were the stars.
-- My landing took three minutes. I flew past the carrier and lost sight of her bow.
-- In the whole fight I never lost any hull. The enemies now get better aim and decide faster. That is built, but not
+- The landing took three minutes. The Swift flew past the carrier, and her bow was out of sight.
+- In the whole fight the Swift never lost any hull. The enemies now get better aim and decide faster. That is built, but not
   played yet.
 - The graphics driver gave up twice during the night, with several jobs on one card. Now the jobs take turns.
 
 #### 31 December 2026: The First Planets
 
-The game gets its first worlds. They come from a planet generator, another project of mine. It computes a whole
-planet from a seed and a list of settings: mountains, seas, air, clouds and plants. Claude wrote the settings, two
-versions for each of three planets. I have not chosen yet, and none of them has been in Unreal.
+The game gets its first worlds. They come from a planet generator, a separate project. It computes a whole
+planet from a seed and a list of settings: mountains, seas, air, clouds and plants. There are two
+versions for each of three planets. The choice is still open, and none of them has been in Unreal.
 
 This is the desert planet. Version A is bright, with layered canyon walls. Version B is darker, with high cliffs.
 
@@ -121,7 +137,7 @@ What went wrong:
 
 #### 29 December 2026: Metal That Looks Like Metal
 
-No new ship this time, but the old ones look better. I looked at an engine in our 3D viewer and missed the metal. The
+No new ship this time, but the old ones look better. In the 3D viewer, the engines did not look like metal. The
 textures were fine. The viewer ignored the part that says what is metal, and drew everything as plastic. This is the
 Mastiff before and after the fix, with the same model and the same light. Look at the ring around the engine intake.
 
@@ -139,7 +155,7 @@ There is also a new tool, a star map. It shows the real stars around the Sun: ab
 
 What went wrong:
 
-- Real metal mirrors its surroundings. In our dark test studio, the inside of a nozzle is now darker than before.
+- Real metal mirrors its surroundings. In the dark test studio, the inside of a nozzle is now darker than before.
 - Raw star data cannot be trusted. The big catalogue has more than two million entries that only seem to be near, so
   the map starts from a list that astronomers have checked.
 
@@ -150,14 +166,14 @@ own, tested every five degrees so that it touches nothing.
 
 ![R-5 Nightjar, the new scout, 15 m long](nightjar-v1.jpg)
 
-The first version was too far from the concept, so I sent it back. This is the second one next to the sheet.
+The first version was too far from the concept, so it went back. This is the second one next to the sheet.
 
-{{< compare before="nightjar-side-art-v1.jpg" after="nightjar-side-v1.jpg" alt="R-5 Nightjar from the side: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="nightjar-side-art-v1.jpg" after="nightjar-side-v1.jpg" alt="R-5 Nightjar from the side: concept art and the painted game model" labels="Concept art|Game model" >}}
 
-The jump gate is finished too. The sheet says 1,000 m across, but I decided on 1,600 m. The opening is almost a
+The jump gate is finished too. The sheet says 1,000 m across, but the gate is now 1,600 m. The opening is almost a
 kilometre wide.
 
-{{< compare before="jump-gate-art-v1.jpg" after="jump-gate-v1.jpg" alt="Jump gate: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="jump-gate-art-v1.jpg" after="jump-gate-v1.jpg" alt="Jump gate: concept art and the painted game model" labels="Concept art|Game model" >}}
 
 A new tool builds alien animals. They have hard plates over soft skin, like insects and crabs, and each one is made for
 the place it lives in: long thin legs in a wetland, thick plates on a lava field. Some float on large sails. Fifteen are
@@ -184,7 +200,7 @@ What went wrong:
 
 The human fleet has a shipyard now: two orbital docks. The big one is 2,390 m long and takes a whole carrier.
 
-{{< compare before="shipyard-art-v1.jpg" after="shipyard-v1.jpg" alt="Orbital shipyard, the large dock: AI concept art and the game model" labels="Concept art|Game model" >}}
+{{< compare before="shipyard-art-v1.jpg" after="shipyard-v1.jpg" alt="Orbital shipyard, the large dock: concept art and the game model" labels="Concept art|Game model" >}}
 
 The small one is 842 m long, for destroyers and freighters. Both are built like a construction kit: 85 different parts,
 placed about 11,300 times. That keeps the files small, and one better part improves the whole dock.
@@ -193,25 +209,25 @@ placed about 11,300 times. That keeps the files small, and one better part impro
 
 The Gnat is a Venthari drone, 7 m long, and the first alien with finished textures.
 
-{{< compare before="gnat-art-v1.jpg" after="gnat-v1.jpg" alt="Gnat, a Venthari drone: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="gnat-art-v1.jpg" after="gnat-v1.jpg" alt="Gnat, a Venthari drone: concept art and the painted game model" labels="Concept art|Game model" >}}
 
-The Owl changed jobs. With three turrets she is no scout, so I made her a gunship, and the fleet needed
-a new scout: the R-5 Nightjar. Twelve AI pictures in three directions came first, then I chose this sheet, also made with AI.
+The Owl changed jobs. With three turrets she is no scout, so she became a gunship, and the fleet needed
+a new scout: the R-5 Nightjar. Twelve pictures in three directions came first, then this sheet.
 There is no model yet.
 
-![R-5 Nightjar, the new scout: AI concept art, no model yet](nightjar-art-v1.jpg)
+![R-5 Nightjar, the new scout: concept art, no model yet](nightjar-art-v1.jpg)
 
-The review page got better too. I can fly around a model with the keyboard, paint on the picture and send it as
-feedback to the AI worker. Canopy glass is clear now.
+The review page got better too. The camera can now fly around a model with the keyboard, and notes can be painted
+right on the picture. Canopy glass is clear now.
 
 Still in work: a jump gate, the cockpits and new canopies.
 
 What went wrong:
 
-- We parked eight ships in the docks as a test. All fit, but one touches two hanging crane arms on her way out. They
+- Eight ships were parked in the docks as a test. All fit, but one touches two hanging crane arms on her way out. They
   have to fold up first.
 - The concept sheet of the big dock contradicts itself: the crane stands on one side in one view and on the other side
-  in the next. We had to pick one.
+  in the next. The model follows one of them.
 
 #### 27 December 2026: Four Ships and a Corridor
 
@@ -219,15 +235,15 @@ Four new ships, each from concept art to a painted game model in one day. The fi
 three turrets. She flies for the navy, so she wears grey, navy blue and yellow instead of the light blue of her
 concept.
 
-{{< compare before="owl-art-v1.jpg" after="owl-v1.jpg" alt="G-2 Owl, the gunship: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="owl-art-v1.jpg" after="owl-v1.jpg" alt="G-2 Owl, the gunship: concept art and the painted game model" labels="Concept art|Game model" >}}
 
 The Finch is a trainer for two, cadet in front, instructor behind. She keeps the white of her concept.
 
-{{< compare before="finch-art-v1.jpg" after="finch-v1.jpg" alt="T-3 Finch, the trainer: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="finch-art-v1.jpg" after="finch-v1.jpg" alt="T-3 Finch, the trainer: concept art and the painted game model" labels="Concept art|Game model" >}}
 
 The Patience is an old freighter, 520 m long. Her rust is different on each side.
 
-{{< compare before="patience-art-v1.jpg" after="patience-v1.jpg" alt="Patience, an old freighter: AI concept art and the painted game model" labels="Concept art|Game model" >}}
+{{< compare before="patience-art-v1.jpg" after="patience-v1.jpg" alt="Patience, an old freighter: concept art and the painted game model" labels="Concept art|Game model" >}}
 
 The Wayfarer is a former passenger liner, 640 m long, with more than 1,300 small windows.
 
@@ -245,12 +261,12 @@ What went wrong:
   inside must look as if the same shipyard had built it. Seventeen pictures were made again.
 - The hangar floor showed a pattern, because every plate looked the same. Turning the plates by quarter turns
   and mixing the texture with itself hides it.
-- The missile loader grips from above, and there is too little room under our heavy fighter. That is still open.
+- The missile loader grips from above, and there is too little room under the heavy fighter. That is still open.
 
 #### 26 December 2026: Colour
 
-The human fleet gets its paint. The rule is 60 / 30 / 10: one main colour, one for large panels, one accent. I started
-with light grey, steel blue and amber. Then I looked at the freighter concept again and changed to dark
+The human fleet gets its paint. The rule is 60 / 30 / 10: one main colour, one for large panels, one accent. The first
+scheme was light grey, steel blue and amber. After another look at the freighter concept it became dark
 grey, navy blue and yellow.
 
 {{< compare before="swift-light-v1.jpg" after="swift-dark-v1.jpg" alt="SF-7 Swift, the interceptor" labels="First scheme|New scheme" >}}
@@ -278,20 +294,20 @@ barrels, recoil, open hatches and reload.
 
 #### 23 to 25 December 2026: A Fleet, Then Its Parts
 
-Twenty ships were modelled in one night, one AI worker per ship. On the 25th the ten largest
+Twenty ships were modelled in one night. On the 25th the ten largest
 got their UVs and separate turrets and engines. Eight landing gears, fourteen weapons and four cockpits
 followed.
 
-{{< compare before="prospector-art-v1.jpg" after="prospector-model-v1.jpg" alt="Prospector, a mining craft: AI concept art and the model, still without textures" labels="Concept art|Model" >}}
+{{< compare before="prospector-art-v1.jpg" after="prospector-model-v1.jpg" alt="Prospector, a mining craft: concept art and the model, still without textures" labels="Concept art|Model" >}}
 
 The aliens are bronze. This is the first material test on one of their ships, not the final texture.
 
-{{< compare before="hive-art-v1.jpg" after="hive-model-v1.jpg" alt="Venthari Hive: AI concept art and the material test on the model" labels="Concept art|Material test" >}}
+{{< compare before="hive-art-v1.jpg" after="hive-model-v1.jpg" alt="Venthari Hive: concept art and the material test on the model" labels="Concept art|Material test" >}}
 
 What went wrong:
 
-- The carrier passed its review with more than 2,400 parts turned inside out. The check could not see it; a worker on
-  another ship found it. Now every ship is tested for it.
+- The carrier passed its review with more than 2,400 parts turned inside out. The check could not see it; it was found
+  during work on another ship. Now every ship is tested for it.
 - On 18 of 20 ships, surfaces lay in exactly the same place, which flickers in a game engine.
-- One ship was sent back for a broken hull that was fine. Our own 3D viewer lost precision on ships longer than about a
+- One ship was sent back for a broken hull that was fine. The 3D viewer lost precision on ships longer than about a
   kilometre.

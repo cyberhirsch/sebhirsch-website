@@ -58,9 +58,9 @@ start and its own flicker. Longer or shorter, the keys are retimed to fit.
 
 ![Marquee letters with light bulbs](marquee.jpg)
 
-![Armour plate, drawn for my game Hostile Contact](plate.jpg)
+![Armour plate, drawn for the game Hostile Contact](plate.jpg)
 
-The armour font started as the title of [Hostile Contact](/rnd/hostile-contact/), my space combat game. It now has
+The armour font started as the title of [Hostile Contact](/rnd/hostile-contact/), a space combat game. It now has
 upper and lower case, digits and the usual symbols.
 
 ### Typing in Blender
