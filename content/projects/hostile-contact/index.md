@@ -5,7 +5,7 @@ draft: false
 categories: ["Game Development"]
 aliases: ["/rnd/hostile-contact/"]
 tags: ["Game Development", "Unreal Engine", "Blender", "Spaceships", "Making Of"]
-featured_image: "featured-v1.jpg"
+featured_image: "featured-v2.jpg"
 description: "The making of a space combat game for Unreal Engine 5.9: a human carrier fleet against the alien Venthari, documented day by day."
 progress:
   - {name: "Textures", value: 88, note: "Of the models so far: 23 of 29 ships and structures"}
@@ -20,6 +20,8 @@ progress:
   - {name: "Sound", value: 42, note: "Flight effects, radio, provisional voices; no music yet"}
   - {name: "Dialogue", value: 3, note: "Two missions written, one with provisional voices"}
 ---
+
+![Hostile Contact, the logo of the game](logo-v1.webp)
 
 ### The Project
 
